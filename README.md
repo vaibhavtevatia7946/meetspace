@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🪐 Meetspaces
+# 🪐 Meetspace
 
 ### *Meetings made human.*
 
