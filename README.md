@@ -2,7 +2,7 @@
 
 # 🪐 Meetspace
 
-### *Meetings made human.*
+### *Meetings made humans.*
 
 A lightweight, zero-dependency video meeting platform featuring direct peer-to-peer WebRTC calls, waiting room moderation, multi-provider OAuth, and local recordings.
 
