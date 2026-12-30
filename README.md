@@ -22,7 +22,7 @@ A lightweight, zero-dependency video meeting platform featuring direct peer-to-p
 
 ## 🌟 What You Can Do
 
-- **Instant & Invite Calls:** Starts an instant meeting or join any session via a unique code.
+- **Instant & Invite Calls:** Start an instant meeting or join any session via a unique code.
 - **Smart Scheduling:** Plan meetings ahead and export calendar invites (`.ics`) for Google Calendar, Apple Calendar, and Outlook.
 - **P2P Audio & Video:** High-fidelity, low-latency WebRTC streams with screen sharing and integrated live chat.
 - **Host Moderation:** Secure waiting room to admit or deny entries, participant eviction, and remote mute requests.
